@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "sha256": "488094c9fba6daa3037b6a265319ae32a03217b25dbf51d49dd1ff7727e2deb1",
+  "documentId": "proto-projects-edit",
+  "screens": [
+    {
+      "screenId": "screen-detail",
+      "requirements": [
+        "返回列表时保留用户离开列表前的筛选条件和滚动位置。",
+        "仅有编辑权限的用户能从详情进入编辑页；服务端也必须独立校验权限。"
+      ],
+      "interactionStates": [
+        "首次读取中：显示占位内容，暂不提供编辑入口；返回列表始终可用。",
+        "读取失败：显示错误和重试入口；重试在当前详情页重新读取。",
+        "无编辑权限：仍展示已有详情，隐藏编辑入口，不跳转到编辑页。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,808 @@
+{
+  "schemaVersion": 2,
+  "documentId": "todomvc-harbor-list",
+  "name": "TodoMVC · Harbor weekend list（合成验收稿）",
+  "entryScreenId": "screen-all",
+  "tokens": {
+    "colors": {
+      "canvas": "#F4F1EA",
+      "surface": "#FFFEFB",
+      "surfaceMuted": "#EFEBE3",
+      "text": "#2C2925",
+      "textMuted": "#6F6A63",
+      "border": "#DDD6C8",
+      "accent": "#3F6F6A",
+      "onAccent": "#FFFFFF",
+      "textSubtle": "#8A847C",
+      "borderSubtle": "#E8E2D6",
+      "accentSoft": "#E4EEEC",
+      "success": "#3F6F6A",
+      "warning": "#B45309",
+      "danger": "#B42318"
+    },
+    "typography": {
+      "fontFamily": "sans",
+      "scale": "default",
+      "baseSize": 15,
+      "headingWeight": 500,
+      "headingTracking": "wide"
+    },
+    "spacing": {
+      "unit": 4,
+      "xs": 4,
+      "sm": 8,
+      "md": 16,
+      "lg": 24,
+      "xl": 40
+    },
+    "radius": {
+      "sm": 6,
+      "md": 10,
+      "lg": 16
+    },
+    "borders": {
+      "width": 1,
+      "style": "solid"
+    },
+    "elevation": "subtle",
+    "artboardWidth": 720
+  },
+  "screens": [
+    {
+      "id": "screen-all",
+      "name": "All",
+      "root": {
+        "id": "all-root",
+        "kind": "stack",
+        "children": [
+          {
+            "id": "all-app",
+            "kind": "card",
+            "children": [
+              {
+                "id": "all-header",
+                "kind": "stack",
+                "children": [
+                  {
+                    "id": "all-title",
+                    "kind": "heading",
+                    "text": "todos",
+                    "level": 1,
+                    "tone": "muted"
+                  },
+                  {
+                    "id": "all-input",
+                    "kind": "field",
+                    "label": "New todo",
+                    "fieldType": "text",
+                    "placeholder": "What needs to be done?",
+                    "helper": "展示用输入，不能新增任务"
+                  }
+                ],
+                "gap": "sm"
+              },
+              {
+                "id": "all-list-div",
+                "kind": "divider"
+              },
+              {
+                "id": "all-list",
+                "kind": "stack",
+                "children": [
+                  {
+                    "id": "all-row-oat-milk",
+                    "kind": "card",
+                    "children": [
+                      {
+                        "id": "all-row-oat-milk-check",
+                        "kind": "field",
+                        "label": "Active",
+                        "fieldType": "toggle",
+                        "checked": false
+                      },
+                      {
+                        "id": "all-row-oat-milk-copy",
+                        "kind": "text",
+                        "text": "Buy oat milk",
+                        "size": "md",
+                        "weight": "regular",
+                        "tone": "default"
+                      }
+                    ],
+                    "label": "任务行 · Buy oat milk",
+                    "density": "compact",
+                    "direction": "horizontal",
+                    "gap": "sm",
+                    "padding": "sm",
+                    "align": "center",
+                    "justify": "start",
+                    "surface": "surface",
+                    "border": "subtle",
+                    "radius": "sm",
+                    "shadow": "none"
+                  },
+                  {
+                    "id": "all-row-north-pier",
+                    "kind": "card",
+                    "children": [
+                      {
+                        "id": "all-row-north-pier-check",
+                        "kind": "field",
+                        "label": "Active",
+                        "fieldType": "toggle",
+                        "checked": false
+                      },
+                      {
+                        "id": "all-row-north-pier-copy",
+                        "kind": "text",
+                        "text": "Email North Pier about the berth invoice",
+                        "size": "md",
+                        "weight": "regular",
+                        "tone": "default"
+                      }
+                    ],
+                    "label": "任务行 · Email North Pier about the berth invoice",
+                    "density": "compact",
+                    "direction": "horizontal",
+                    "gap": "sm",
+                    "padding": "sm",
+                    "align": "center",
+                    "justify": "start",
+                    "surface": "surface",
+                    "border": "subtle",
+                    "radius": "sm",
+                    "shadow": "none"
+                  },
+                  {
+                    "id": "all-row-kettle",
+                    "kind": "card",
+                    "children": [
+                      {
+                        "id": "all-row-kettle-check",
+                        "kind": "field",
+                        "label": "Completed",
+                        "fieldType": "toggle",
+                        "checked": true
+                      },
+                      {
+                        "id": "all-row-kettle-copy",
+                        "kind": "text",
+                        "text": "Rinse the camping kettle",
+                        "size": "md",
+                        "weight": "regular",
+                        "tone": "muted"
+                      },
+                      {
+                        "id": "all-row-kettle-mark",
+                        "kind": "badge",
+                        "text": "Done",
+                        "tone": "neutral",
+                        "variant": "outline"
+                      }
+                    ],
+                    "label": "任务行 · Rinse the camping kettle",
+                    "density": "compact",
+                    "direction": "horizontal",
+                    "gap": "sm",
+                    "padding": "sm",
+                    "align": "center",
+                    "justify": "start",
+                    "surface": "muted",
+                    "border": "subtle",
+                    "radius": "sm",
+                    "shadow": "none"
+                  },
+                  {
+                    "id": "all-row-market-stall",
+                    "kind": "card",
+                    "children": [
+                      {
+                        "id": "all-row-market-stall-check",
+                        "kind": "field",
+                        "label": "Active",
+                        "fieldType": "toggle",
+                        "checked": false
+                      },
+                      {
+                        "id": "all-row-market-stall-copy",
+                        "kind": "text",
+                        "text": "Book Saturday market stall",
+                        "size": "md",
+                        "weight": "regular",
+                        "tone": "default"
+                      }
+                    ],
+                    "label": "任务行 · Book Saturday market stall",
+                    "density": "compact",
+                    "direction": "horizontal",
+                    "gap": "sm",
+                    "padding": "sm",
+                    "align": "center",
+                    "justify": "start",
+                    "surface": "surface",
+                    "border": "subtle",
+                    "radius": "sm",
+                    "shadow": "none"
+                  },
+                  {
+                    "id": "all-row-atlas",
+                    "kind": "card",
+                    "children": [
+                      {
+                        "id": "all-row-atlas-check",
+                        "kind": "field",
+                        "label": "Completed",
+                        "fieldType": "toggle",
+                        "checked": true
+                      },
+                      {
+                        "id": "all-row-atlas-copy",
+                        "kind": "text",
+                        "text": "Return the library atlas",
+                        "size": "md",
+                        "weight": "regular",
+                        "tone": "muted"
+                      },
+                      {
+                        "id": "all-row-atlas-mark",
+                        "kind": "badge",
+                        "text": "Done",
+                        "tone": "neutral",
+                        "variant": "outline"
+                      }
+                    ],
+                    "label": "任务行 · Return the library atlas",
+                    "density": "compact",
+                    "direction": "horizontal",
+                    "gap": "sm",
+                    "padding": "sm",
+                    "align": "center",
+                    "justify": "start",
+                    "surface": "muted",
+                    "border": "subtle",
+                    "radius": "sm",
+                    "shadow": "none"
+                  }
+                ],
+                "label": "任务列表",
+                "gap": "xs"
+              },
+              {
+                "id": "all-foot-div",
+                "kind": "divider"
+              },
+              {
+                "id": "all-footer",
+                "kind": "stack",
+                "children": [
+                  {
+                    "id": "all-count",
+                    "kind": "text",
+                    "text": "3 items left",
+                    "size": "sm",
+                    "tone": "muted"
+                  },
+                  {
+                    "id": "all-filters",
+                    "kind": "stack",
+                    "children": [
+                      {
+                        "id": "all-filter-all",
+                        "kind": "nav-item",
+                        "text": "All",
+                        "active": true,
+                        "badge": "5",
+                        "targetScreenId": "screen-all"
+                      },
+                      {
+                        "id": "all-filter-active",
+                        "kind": "nav-item",
+                        "text": "Active",
+                        "active": false,
+                        "badge": "3",
+                        "targetScreenId": "screen-active"
+                      },
+                      {
+                        "id": "all-filter-completed",
+                        "kind": "nav-item",
+                        "text": "Completed",
+                        "active": false,
+                        "badge": "2",
+                        "targetScreenId": "screen-completed"
+                      }
+                    ],
+                    "label": "筛选",
+                    "direction": "horizontal",
+                    "gap": "sm",
+                    "align": "center",
+                    "wrap": true
+                  },
+                  {
+                    "id": "all-clear",
+                    "kind": "button",
+                    "text": "Clear completed",
+                    "variant": "ghost",
+                    "size": "sm"
+                  }
+                ],
+                "label": "列表页脚",
+                "direction": "horizontal",
+                "gap": "sm",
+                "padding": "sm",
+                "align": "center",
+                "justify": "between",
+                "wrap": true
+              }
+            ],
+            "label": "应用外壳",
+            "density": "comfortable",
+            "gap": "md",
+            "padding": "lg",
+            "surface": "surface",
+            "border": "default",
+            "radius": "md",
+            "shadow": "sm"
+          },
+          {
+            "id": "all-note",
+            "kind": "text",
+            "text": "可点击筛选跳转画板。勾选、新增、清除均为静态展示。",
+            "size": "xs",
+            "tone": "muted"
+          }
+        ],
+        "label": "TodoMVC 外壳",
+        "gap": "md",
+        "padding": "lg",
+        "align": "center",
+        "surface": "canvas"
+      }
+    },
+    {
+      "id": "screen-active",
+      "name": "Active",
+      "root": {
+        "id": "active-root",
+        "kind": "stack",
+        "children": [
+          {
+            "id": "active-app",
+            "kind": "card",
+            "children": [
+              {
+                "id": "active-header",
+                "kind": "stack",
+                "children": [
+                  {
+                    "id": "active-title",
+                    "kind": "heading",
+                    "text": "todos",
+                    "level": 1,
+                    "tone": "muted"
+                  },
+                  {
+                    "id": "active-input",
+                    "kind": "field",
+                    "label": "New todo",
+                    "fieldType": "text",
+                    "placeholder": "What needs to be done?",
+                    "helper": "展示用输入，不能新增任务"
+                  }
+                ],
+                "gap": "sm"
+              },
+              {
+                "id": "active-list-div",
+                "kind": "divider"
+              },
+              {
+                "id": "active-list",
+                "kind": "stack",
+                "children": [
+                  {
+                    "id": "active-row-oat-milk",
+                    "kind": "card",
+                    "children": [
+                      {
+                        "id": "active-row-oat-milk-check",
+                        "kind": "field",
+                        "label": "Active",
+                        "fieldType": "toggle",
+                        "checked": false
+                      },
+                      {
+                        "id": "active-row-oat-milk-copy",
+                        "kind": "text",
+                        "text": "Buy oat milk",
+                        "size": "md",
+                        "weight": "regular",
+                        "tone": "default"
+                      }
+                    ],
+                    "label": "任务行 · Buy oat milk",
+                    "density": "compact",
+                    "direction": "horizontal",
+                    "gap": "sm",
+                    "padding": "sm",
+                    "align": "center",
+                    "justify": "start",
+                    "surface": "surface",
+                    "border": "subtle",
+                    "radius": "sm",
+                    "shadow": "none"
+                  },
+                  {
+                    "id": "active-row-north-pier",
+                    "kind": "card",
+                    "children": [
+                      {
+                        "id": "active-row-north-pier-check",
+                        "kind": "field",
+                        "label": "Active",
+                        "fieldType": "toggle",
+                        "checked": false
+                      },
+                      {
+                        "id": "active-row-north-pier-copy",
+                        "kind": "text",
+                        "text": "Email North Pier about the berth invoice",
+                        "size": "md",
+                        "weight": "regular",
+                        "tone": "default"
+                      }
+                    ],
+                    "label": "任务行 · Email North Pier about the berth invoice",
+                    "density": "compact",
+                    "direction": "horizontal",
+                    "gap": "sm",
+                    "padding": "sm",
+                    "align": "center",
+                    "justify": "start",
+                    "surface": "surface",
+                    "border": "subtle",
+                    "radius": "sm",
+                    "shadow": "none"
+                  },
+                  {
+                    "id": "active-row-market-stall",
+                    "kind": "card",
+                    "children": [
+                      {
+                        "id": "active-row-market-stall-check",
+                        "kind": "field",
+                        "label": "Active",
+                        "fieldType": "toggle",
+                        "checked": false
+                      },
+                      {
+                        "id": "active-row-market-stall-copy",
+                        "kind": "text",
+                        "text": "Book Saturday market stall",
+                        "size": "md",
+                        "weight": "regular",
+                        "tone": "default"
+                      }
+                    ],
+                    "label": "任务行 · Book Saturday market stall",
+                    "density": "compact",
+                    "direction": "horizontal",
+                    "gap": "sm",
+                    "padding": "sm",
+                    "align": "center",
+                    "justify": "start",
+                    "surface": "surface",
+                    "border": "subtle",
+                    "radius": "sm",
+                    "shadow": "none"
+                  }
+                ],
+                "label": "任务列表",
+                "gap": "xs"
+              },
+              {
+                "id": "active-foot-div",
+                "kind": "divider"
+              },
+              {
+                "id": "active-footer",
+                "kind": "stack",
+                "children": [
+                  {
+                    "id": "active-count",
+                    "kind": "text",
+                    "text": "3 items left",
+                    "size": "sm",
+                    "tone": "muted"
+                  },
+                  {
+                    "id": "active-filters",
+                    "kind": "stack",
+                    "children": [
+                      {
+                        "id": "active-filter-all",
+                        "kind": "nav-item",
+                        "text": "All",
+                        "active": false,
+                        "badge": "5",
+                        "targetScreenId": "screen-all"
+                      },
+                      {
+                        "id": "active-filter-active",
+                        "kind": "nav-item",
+                        "text": "Active",
+                        "active": true,
+                        "badge": "3",
+                        "targetScreenId": "screen-active"
+                      },
+                      {
+                        "id": "active-filter-completed",
+                        "kind": "nav-item",
+                        "text": "Completed",
+                        "active": false,
+                        "badge": "2",
+                        "targetScreenId": "screen-completed"
+                      }
+                    ],
+                    "label": "筛选",
+                    "direction": "horizontal",
+                    "gap": "sm",
+                    "align": "center",
+                    "wrap": true
+                  },
+                  {
+                    "id": "active-clear",
+                    "kind": "button",
+                    "text": "Clear completed",
+                    "variant": "ghost",
+                    "size": "sm"
+                  }
+                ],
+                "label": "列表页脚",
+                "direction": "horizontal",
+                "gap": "sm",
+                "padding": "sm",
+                "align": "center",
+                "justify": "between",
+                "wrap": true
+              }
+            ],
+            "label": "应用外壳",
+            "density": "comfortable",
+            "gap": "md",
+            "padding": "lg",
+            "surface": "surface",
+            "border": "default",
+            "radius": "md",
+            "shadow": "sm"
+          },
+          {
+            "id": "active-note",
+            "kind": "text",
+            "text": "可点击筛选跳转画板。勾选、新增、清除均为静态展示。",
+            "size": "xs",
+            "tone": "muted"
+          }
+        ],
+        "label": "TodoMVC 外壳",
+        "gap": "md",
+        "padding": "lg",
+        "align": "center",
+        "surface": "canvas"
+      }
+    },
+    {
+      "id": "screen-completed",
+      "name": "Completed",
+      "root": {
+        "id": "completed-root",
+        "kind": "stack",
+        "children": [
+          {
+            "id": "completed-app",
+            "kind": "card",
+            "children": [
+              {
+                "id": "completed-header",
+                "kind": "stack",
+                "children": [
+                  {
+                    "id": "completed-title",
+                    "kind": "heading",
+                    "text": "todos",
+                    "level": 1,
+                    "tone": "muted"
+                  },
+                  {
+                    "id": "completed-input",
+                    "kind": "field",
+                    "label": "New todo",
+                    "fieldType": "text",
+                    "placeholder": "What needs to be done?",
+                    "helper": "展示用输入，不能新增任务"
+                  }
+                ],
+                "gap": "sm"
+              },
+              {
+                "id": "completed-list-div",
+                "kind": "divider"
+              },
+              {
+                "id": "completed-list",
+                "kind": "stack",
+                "children": [
+                  {
+                    "id": "completed-row-kettle",
+                    "kind": "card",
+                    "children": [
+                      {
+                        "id": "completed-row-kettle-check",
+                        "kind": "field",
+                        "label": "Completed",
+                        "fieldType": "toggle",
+                        "checked": true
+                      },
+                      {
+                        "id": "completed-row-kettle-copy",
+                        "kind": "text",
+                        "text": "Rinse the camping kettle",
+                        "size": "md",
+                        "weight": "regular",
+                        "tone": "muted"
+                      },
+                      {
+                        "id": "completed-row-kettle-mark",
+                        "kind": "badge",
+                        "text": "Done",
+                        "tone": "neutral",
+                        "variant": "outline"
+                      }
+                    ],
+                    "label": "任务行 · Rinse the camping kettle",
+                    "density": "compact",
+                    "direction": "horizontal",
+                    "gap": "sm",
+                    "padding": "sm",
+                    "align": "center",
+                    "justify": "start",
+                    "surface": "muted",
+                    "border": "subtle",
+                    "radius": "sm",
+                    "shadow": "none"
+                  },
+                  {
+                    "id": "completed-row-atlas",
+                    "kind": "card",
+                    "children": [
+                      {
+                        "id": "completed-row-atlas-check",
+                        "kind": "field",
+                        "label": "Completed",
+                        "fieldType": "toggle",
+                        "checked": true
+                      },
+                      {
+                        "id": "completed-row-atlas-copy",
+                        "kind": "text",
+                        "text": "Return the library atlas",
+                        "size": "md",
+                        "weight": "regular",
+                        "tone": "muted"
+                      },
+                      {
+                        "id": "completed-row-atlas-mark",
+                        "kind": "badge",
+                        "text": "Done",
+                        "tone": "neutral",
+                        "variant": "outline"
+                      }
+                    ],
+                    "label": "任务行 · Return the library atlas",
+                    "density": "compact",
+                    "direction": "horizontal",
+                    "gap": "sm",
+                    "padding": "sm",
+                    "align": "center",
+                    "justify": "start",
+                    "surface": "muted",
+                    "border": "subtle",
+                    "radius": "sm",
+                    "shadow": "none"
+                  }
+                ],
+                "label": "任务列表",
+                "gap": "xs"
+              },
+              {
+                "id": "completed-foot-div",
+                "kind": "divider"
+              },
+              {
+                "id": "completed-footer",
+                "kind": "stack",
+                "children": [
+                  {
+                    "id": "completed-count",
+                    "kind": "text",
+                    "text": "3 items left",
+                    "size": "sm",
+                    "tone": "muted"
+                  },
+                  {
+                    "id": "completed-filters",
+                    "kind": "stack",
+                    "children": [
+                      {
+                        "id": "completed-filter-all",
+                        "kind": "nav-item",
+                        "text": "All",
+                        "active": false,
+                        "badge": "5",
+                        "targetScreenId": "screen-all"
+                      },
+                      {
+                        "id": "completed-filter-active",
+                        "kind": "nav-item",
+                        "text": "Active",
+                        "active": false,
+                        "badge": "3",
+                        "targetScreenId": "screen-active"
+                      },
+                      {
+                        "id": "completed-filter-completed",
+                        "kind": "nav-item",
+                        "text": "Completed",
+                        "active": true,
+                        "badge": "2",
+                        "targetScreenId": "screen-completed"
+                      }
+                    ],
+                    "label": "筛选",
+                    "direction": "horizontal",
+                    "gap": "sm",
+                    "align": "center",
+                    "wrap": true
+                  },
+                  {
+                    "id": "completed-clear",
+                    "kind": "button",
+                    "text": "Clear completed",
+                    "variant": "ghost",
+                    "size": "sm"
+                  }
+                ],
+                "label": "列表页脚",
+                "direction": "horizontal",
+                "gap": "sm",
+                "padding": "sm",
+                "align": "center",
+                "justify": "between",
+                "wrap": true
+              }
+            ],
+            "label": "应用外壳",
+            "density": "comfortable",
+            "gap": "md",
+            "padding": "lg",
+            "surface": "surface",
+            "border": "default",
+            "radius": "md",
+            "shadow": "sm"
+          },
+          {
+            "id": "completed-note",
+            "kind": "text",
+            "text": "可点击筛选跳转画板。勾选、新增、清除均为静态展示。",
+            "size": "xs",
+            "tone": "muted"
+          }
+        ],
+        "label": "TodoMVC 外壳",
+        "gap": "md",
+        "padding": "lg",
+        "align": "center",
+        "surface": "canvas"
+      }
+    }
+  ]
+}

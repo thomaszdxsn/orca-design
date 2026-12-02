@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "documentId": "proto-projects",
+  "name": "Projects",
+  "entryScreenId": "screen-list",
+  "screens": [
+    {
+      "id": "screen-list",
+      "name": "项目列表",
+      "elements": [
+        {
+          "id": "list-title",
+          "kind": "heading",
+          "text": "项目列表"
+        },
+        {
+          "id": "list-subtitle",
+          "kind": "text",
+          "text": "选择一个项目查看详情"
+        },
+        {
+          "id": "list-open-alpha",
+          "kind": "button",
+          "text": "打开 Alpha",
+          "targetScreenId": "screen-detail"
+        }
+      ]
+    },
+    {
+      "id": "screen-detail",
+      "name": "项目详情",
+      "elements": [
+        {
+          "id": "detail-title",
+          "kind": "heading",
+          "text": "项目 Alpha"
+        },
+        {
+          "id": "detail-body",
+          "kind": "text",
+          "text": "Alpha 是合成样例项目。"
+        },
+        {
+          "id": "detail-back",
+          "kind": "button",
+          "text": "返回列表",
+          "targetScreenId": "screen-list"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "documentId": "proto-projects-edit",
+  "buttons": [
+    { "elementId": "list-open-alpha", "sourcePath": "src/ProjectButton.js", "exportName": "ProjectButton" },
+    { "elementId": "detail-edit", "sourcePath": "src/ProjectButton.js", "exportName": "ProjectButton" },
+    { "elementId": "detail-back", "sourcePath": "src/ProjectButton.js", "exportName": "ProjectButton" },
+    { "elementId": "edit-back", "sourcePath": "src/ProjectButton.js", "exportName": "ProjectButton" }
+  ]
+}

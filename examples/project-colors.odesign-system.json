@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "colors": {
+    "surface": "#F4F4F5",
+    "onSurface": "#18181B",
+    "primary": "#2563EB",
+    "onPrimary": "#FFFFFF"
+  }
+}

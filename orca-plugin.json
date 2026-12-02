@@ -1,0 +1,32 @@
+{
+  "manifestVersion": 2,
+  "id": "design-editor",
+  "name": "Design Editor",
+  "version": "0.12.0",
+  "description": "Canvas-first custom editor for versioned .odesign prototypes (v2 high-fidelity composable designs and legacy v1 wireframes) with in-place property editing, local change-request export, on-demand visual diff candidate apply, and on-demand export, compare, feedback, color system, button mapping, and legacy manual tools.",
+  "engines": {
+    "orca": ">=1.4.287"
+  },
+  "execution": "sandboxed-ui",
+  "pluginApi": 1,
+  "capabilities": [],
+  "contributes": {
+    "customEditors": [
+      {
+        "id": "design-editor",
+        "title": "Design",
+        "extensions": [".odesign"],
+        "entry": "editor/main.ts",
+        "frame": "isolated"
+      }
+    ],
+    "newFiles": [
+      {
+        "id": "two-screen-prototype",
+        "title": "Tasks example",
+        "extension": ".odesign",
+        "template": "templates/todomvc-example.odesign"
+      }
+    ]
+  }
+}

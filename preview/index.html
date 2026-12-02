@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Design Proto · isolated preview</title>
+    <style>
+      :root { color-scheme: light; }
+      html, body { margin: 0; height: 100%; }
+      body { font: 14px/1.45 ui-sans-serif, system-ui, sans-serif; background: #f4f4f5; color: #111; }
+      .note { margin: 0; padding: 10px 16px; background: #111; color: #fafafa; }
+      .stage { padding: 24px; display: grid; place-items: start center; }
+      .artboard {
+        width: min(360px, 100%);
+        min-height: 420px;
+        padding: 24px;
+        border: 1px solid #d4d4d8;
+        border-radius: 12px;
+        background: #fff;
+        display: grid;
+        align-content: start;
+        gap: 12px;
+      }
+      h1 { margin: 0; font-size: 22px; }
+      p { margin: 0; color: #52525b; }
+      button {
+        justify-self: start;
+        padding: 8px 14px;
+        border: 0;
+        border-radius: 8px;
+        background: #111;
+        color: #fff;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <p class="note">隔离本地预览（非 Orca 桌面自定义编辑器）。合成三屏样例，不是真实 agent 输出。预览点击只导航，不写文档。</p>
+    <main class="stage">
+      <section class="artboard" data-screen="screen-list" aria-label="项目列表">
+        <h1>项目列表</h1>
+        <p>选择一个项目查看详情</p>
+        <button type="button" data-go="screen-detail">打开 Alpha</button>
+      </section>
+      <section class="artboard" data-screen="screen-detail" aria-label="项目详情" hidden>
+        <h1>项目 Alpha</h1>
+        <p>Alpha 是合成样例项目。</p>
+        <button type="button" data-go="screen-edit">编辑项目</button>
+        <button type="button" data-go="screen-list">返回列表</button>
+      </section>
+      <section class="artboard" data-screen="screen-edit" aria-label="编辑项目" hidden>
+        <h1>编辑 Alpha</h1>
+        <p>修改项目名称后返回详情。</p>
+        <button type="button" data-go="screen-detail">返回详情</button>
+      </section>
+    </main>
+    <script>
+      const screens = document.querySelectorAll('[data-screen]')
+      function show(id) {
+        for (const screen of screens) {
+          screen.hidden = screen.getAttribute('data-screen') !== id
+        }
+      }
+      document.querySelector('.stage').addEventListener('click', (event) => {
+        const button = event.target.closest('[data-go]')
+        if (!button) return
+        show(button.getAttribute('data-go'))
+      })
+      show('screen-list')
+    </script>
+  </body>
+</html>
